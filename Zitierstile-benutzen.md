@@ -12,8 +12,8 @@ Um ein Zitat einer Quelle zuordnen zu können, muss du die Quelle erst einmal er
 1. Gehe in Word auf `Referenzen > Zitate und Literaturverzeichnis > Quellen verwalten`. In diesem Fenster kannst du nicht nur neue Quellen erstellen, sondern auch deine bereits bestehenden Quellen bearbeiten oder löschen.
 ![image](https://github.com/user-attachments/assets/ce231b6d-ca0d-4330-86c8-4b0396b1961d)
 2. Wir klicken auf neu, um eine neue Quelle zu erstellen.
-3. Das wichtigste ist immer, den Quellentypen zu definieren. Das Ortweinzitat hat hierfür ein paar spezielle Regeln, die an die Anforderungen der Ortweinschule angepasst sind (<HIER>). Wir nehmen jetzt einmal die Quelle `Artikel in einer Zeitschrift`.
-4. Alle für diesen Quellentypen relevanten Daten werden dir dann angezeigt. Deswegen ist es wichtig, dass du den richtigen Quellentypen auswählst. Jetzt müssen wir alle Felder Befüllen. Was genau dort reingehört findest du <HIER>. Das kann so aussehen:
+3. Das wichtigste ist immer, den Quellentypen zu definieren. Das Ortweinzitat hat hierfür ein paar spezielle Regeln, die an die Anforderungen der Ortweinschule angepasst sind (HIER). Wir nehmen jetzt einmal die Quelle `Artikel in einer Zeitschrift`.
+4. Alle für diesen Quellentypen relevanten Daten werden dir dann angezeigt. Deswegen ist es wichtig, dass du den richtigen Quellentypen auswählst. Jetzt müssen wir alle Felder Befüllen. Was genau dort reingehört findest du HIER. Das kann so aussehen:
 ![image](https://github.com/user-attachments/assets/1a895216-1d87-4259-b398-62e035baf33d)
 5. Mit dem Klick auf `Ok` hast du deine erste Quelle erstellt!
 ## Zitieren aus einer Quelle
