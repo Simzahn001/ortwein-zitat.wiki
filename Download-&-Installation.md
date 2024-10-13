@@ -26,4 +26,4 @@ Am besten öffnest du eine Issue auf GitHub, dann bekomme ich eine Benachrichtig
 [Hier](https://github.com/Simzahn001/ortwein-zitat/issues/new) kannst du so eine Issue erstellen.
 
 # Wie verwende ich Zitierstile?
-Das kannst du <HIER> erfahren!
+Das kannst du [hier](https://github.com/Simzahn001/ortwein-zitat/wiki/Zitierstile-benutzen) erfahren!
