@@ -22,7 +22,7 @@ Nun musst du lediglich mehr die `Ortweinzitat.xsl` Datei von deinem extrahierten
 Nachdem du alle Instanzen von Word geschlossen hast und Word neu öffnest, sollte der Zitierstil unter dem Reiter `Referenzen > Zitate und Literaturverzeichnis > Formatvorlage` im Dropdown-Menü auswählbar sein.
 
 # HILFEEEE!!!! ES HAT NICHT FUNKTIONIERT!
-Am besten Öffnest du eine Issue auf GitHub, dann werde ich dir so schnell es geht helfen.
+Am besten öffnest du eine Issue auf GitHub, dann bekomme ich eine Benachrichtigung auf mein Handy ;).
 [Hier](https://github.com/Simzahn001/ortwein-zitat/issues/new) kannst du so eine Issue erstellen.
 
 # Wie verwende ich Zitierstile?
