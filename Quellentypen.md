@@ -1,4 +1,4 @@
-Da man in Word nur die vorgefertigten Quellentypen verwenden kann, muss man manchmal etwas pfuschen, um alle relevanten Information für einen Quellentyp anzugeben (z.B. es gibt keinen Quellentyp "Persönliches Gespräch", deswegen wurde hierfür der Quellentyp "Interview" verwendet. Man kann aber bei den Personen keine Firma hinzufügen, deswegen muss dafür das Feld "Weiterer Vorname" verwendet werden.) Meistens ist es sehr intuitiv, aber es gibt leider ein paar [Besonderheiten](#Besonderheiten).
+Da man in Word nur die vorgefertigten Quellentypen verwenden kann, muss man manchmal etwas pfuschen, um alle relevanten Information für einen Quellentyp anzugeben (z.B. es gibt keinen Quellentyp "Persönliches Gespräch" in MS Word, deswegen wurde hierfür der Quellentyp "Interview" verwendet. Man kann aber bei den Personen keine Firma hinzufügen, deswegen muss dafür das Feld "Weiterer Vorname" verwendet werden.) Meistens ist es sehr intuitiv, aber es gibt leider ein paar [Besonderheiten](#Besonderheiten).
 
 # Quellentypen
 |  Word-Quellentyp | Verwendung  |
